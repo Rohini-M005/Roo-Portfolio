@@ -234,8 +234,8 @@ function App() {
                     96.8%
                   </p>
                   <p className="text-[#2B2420]/75 leading-relaxed">
-                    Strong foundation in Mathematics, Physics, Chemistry,
-                    and Computer Science.
+                    Strong foundation in Physics, Chemistry, Mathematics
+                    and Biology.
                   </p>
                 </div>
               </div>
